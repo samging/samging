@@ -4,4 +4,4 @@
 I coded a kmp application in kotlin, which is just an Android platform abstraction for pc. \
 I've done a bit of backend development (mostly spring boot) and AWS services using a TDD approach. \
 There's also an amie interpreter project that lets you run hugging face **models locally** and create pipelines. \
-https://github.com/samging/amieCli <- give it a try. 
+[give it a try](https://github.com/samging/amieCli)
