@@ -1,5 +1,5 @@
 ![Kotlin-shield](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&labelColor=000000&logo=kotlin&logoColor=white)
-![Some-c](https://img.shields.io/badge/Just%20C-6691A4?style=for-the-badge&labelColor=000000&logo=c&logoColor=white) 
+![Some-c](https://img.shields.io/badge/C-6691A4?style=for-the-badge&labelColor=000000&logo=c&logoColor=white) 
 
 I coded a KMP application in Kotlin, which is just an Android platform abstraction for pc. \
 I've done a bit of backend development (mostly Spring Boot) and AWS services using a TDD approach. \
