@@ -3,5 +3,5 @@
 
 I coded a KMP application in Kotlin, which is just an Android platform abstraction for pc. \
 I've done a bit of backend development (mostly Spring Boot) and AWS services using a TDD approach. \
-There's also an amie interpreter project that lets you run hugging face **models locally** and create pipelines. \
-[give it a try](https://github.com/samging/amieCli)
+There's also **Vektor**, an interpreter project that lets you run hugging face **models locally** and create pipelines. \
+[give it a try](https://github.com/samging/AmieCli) or [read the docs](https://samging.github.io/Websites/vektor/)
